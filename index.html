@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ankita!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="bgCanvas"></canvas>
+
+    <div id="page1" class="page active">
+        <div class="card">
+            <svg class="main-flower" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 10 C60 30, 80 40, 90 50 C80 60, 60 70, 50 90 C40 70, 20 60, 10 50 C20 40, 40 30, 50 10 Z" fill="#ffffff" filter="drop-shadow(0px 0px 5px rgba(255,255,255,0.8))"/>
+                <circle cx="50" cy="50" r="10" fill="#f0f8ff" />
+            </svg>
+            <h1>Happy Birthday Ankita!</h1>
+            <p>Here is a little surprise just for you...</p>
+            <button class="btn" onclick="nextPage('page1', 'page2')">See what's inside</button>
+        </div>
+    </div>
+
+    <div id="page2" class="page">
+        <div class="card">
+            <h1>Pick a Gift!</h1>
+            <p>Any box you like...</p>
+            <div class="gifts-container">
+                <img src="cake2.png.png" class="gift-box-img" onclick="nextPage('page2', 'page3')" alt="Gift">
+                <img src="cake2.png.png" class="gift-box-img" onclick="nextPage('page2', 'page3')" alt="Gift">
+                <img src="cake2.png.png" class="gift-box-img" onclick="nextPage('page2', 'page3')" alt="Gift">
+            </div>
+        </div>
+    </div>
+
+    <div id="page3" class="page">
+        <div class="card">
+            <h1>A sweet MSG for a sweet girl 🤭</h1>
+            <p>
+                Happiest birthday!<br>
+                Always keep smiling, because your smile literally brightens up the whole room!<br>
+                Wishing you endless happiness and all the success in the world.
+            </p>
+            <button class="btn" onclick="startButterflyGame()">One Last Surprise</button>
+        </div>
+    </div>
+
+    <div id="page4" class="page">
+        <div id="butterflyCount">Butterflies left: 5</div>
+        <h1 style="position: absolute; top: 10%; color: white; text-shadow: 1px 1px 5px rgba(0,0,0,0.2);">Catch the Butterflies!</h1>
+        <div id="gameArea"></div>
+    </div>
+
+    <div id="page5" class="page">
+        <div class="card">
+            <svg class="main-flower" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 10 C60 30, 80 40, 90 50 C80 60, 60 70, 50 90 C40 70, 20 60, 10 50 C20 40, 40 30, 50 10 Z" fill="#ffffff"/>
+            </svg>
+            <h1>Happy Birthday Once Again!</h1>
+            <p>You caught all the happiness! Have the best year ahead.</p>
+            <button class="btn" onclick="location.reload()">Restart</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
